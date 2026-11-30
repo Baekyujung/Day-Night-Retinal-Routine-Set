@@ -497,21 +497,21 @@
 
   /* ===== Theme: Wrinkle Rewind inspired ===== */
   :root{
-    --bg:#F7F8FD; --panel:#FFFFFF; --panel-2:#EEF1FB; --line:#E2E6F2;
-    --ink:#111633; --ink-dim:#5D6478;
-    --day:#DE6F08; --day-dim:#FBF7D2;
-    --night:#3A5BD0; --night-dim:#EEF1FB;
-    --peri:#8B9CEB; --lemon:#F0E75A; --lemon-deep:#F6EE8E;
+    --bg:#F6F5FF; --panel:#FFFFFF; --panel-2:#ECEAFB; --line:rgba(18,19,43,0.10);
+    --ink:#12132B; --ink-dim:#5F6384;
+    --day:#E4510B; --day-dim:#FFE9D9;
+    --night:#4A3AFF; --night-dim:#E9E6FF;
+    --peri:#9A92FF; --lemon:#FFC9A0; --lemon-deep:#FFDFC6;
     --display:'Montserrat','Arial Black',system-ui,sans-serif;
     --body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
   }
   body{
     background:
-      radial-gradient(60% 38% at 15% 0%, rgba(240,231,90,0.34), transparent 70%),
-      radial-gradient(55% 36% at 100% 22%, rgba(139,156,235,0.30), transparent 70%),
-      radial-gradient(60% 36% at 0% 62%, rgba(240,231,90,0.22), transparent 70%),
-      radial-gradient(60% 36% at 100% 92%, rgba(139,156,235,0.24), transparent 70%),
-      #FFFFFF;
+      radial-gradient(60% 38% at 12% 0%, rgba(255,140,60,0.26), transparent 70%),
+      radial-gradient(55% 36% at 100% 24%, rgba(110,92,255,0.22), transparent 70%),
+      radial-gradient(60% 36% at 0% 64%, rgba(255,140,60,0.16), transparent 70%),
+      radial-gradient(60% 36% at 100% 92%, rgba(110,92,255,0.18), transparent 70%),
+      #FFFBF7;
     background-attachment:fixed;
     font-family:var(--body);letter-spacing:0.005em;
   }
@@ -533,15 +533,15 @@
   }
   .tabbtn svg{width:16px;height:16px;color:var(--peri);}
   .tabbtn.active{background:var(--night);border-color:var(--night);color:#fff;box-shadow:0 6px 16px -4px rgba(58,91,208,0.55);}
-  .tabbtn.active svg{color:var(--lemon);}
+  .tabbtn.active svg{color:#fff;}
 
   /* headings */
   .eyebrow{display:flex;width:100%;align-items:center;gap:12px;margin-bottom:6px;}
   .eyebrow .chip{padding:6px 12px;border-radius:999px;font-family:var(--display);font-size:10.5px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;}
-  .chip.day{background:var(--lemon);color:var(--ink);}
+  .chip.day{background:var(--day);color:#fff;}
   .chip.night{background:var(--night);color:#fff;}
   #tab-angle1 .eyebrow::before,#tab-angle4 .eyebrow::before,#tab-angle5 .eyebrow::before,#tab-angle6 .eyebrow::before{
-    font-family:var(--display);font-weight:900;font-size:46px;line-height:0.85;color:#C9D2F6;
+    font-family:var(--display);font-weight:900;font-size:46px;line-height:0.85;color:#D9D5FF;
     letter-spacing:-0.02em;
   }
   #tab-angle1 .eyebrow::before{content:"01";}
@@ -589,12 +589,12 @@
   .refmodal-panel{border-radius:24px;border:1.5px solid var(--ink);}
   .refmodal-panel h3{font-family:var(--display);font-weight:900;font-size:18px;}
   .refmodal-close{background:var(--lemon-deep);color:var(--ink);}
-  .script-line{background:var(--lemon-soft,#FBF7D2);border-radius:14px;font-weight:600;}
-  .tip-line{background:#FBF7D2;border:1.5px dashed rgba(17,22,51,0.35);border-radius:14px;padding:12px 14px;font-weight:500;}
+  .script-line{background:var(--day-dim);border-radius:14px;font-weight:600;}
+  .tip-line{background:var(--day-dim);border:1.5px dashed rgba(17,22,51,0.35);border-radius:14px;padding:12px 14px;font-weight:500;}
   .tip-line b{display:inline-block;margin-bottom:6px;padding:3px 10px;border-radius:999px;background:var(--ink);color:#fff;font-size:10px;letter-spacing:0.1em;}
   .scene-num{background:var(--night);color:#fff;font-family:var(--display);font-weight:900;}
   .price-scene.finale .scene-num{background:var(--day);}
-  .scene-line{background:#FBF7D2;border-radius:12px;color:var(--ink);}
+  .scene-line{background:var(--day-dim);border-radius:12px;color:var(--ink);}
   .scene-line b{color:var(--day);}
   .price-scene.finale .scene-line{background:var(--night-dim);}
   .price-scene.finale .scene-line b{color:var(--night);}
@@ -619,7 +619,97 @@
   }
   .price-save::before{content:"";position:absolute;inset:5px;border-radius:50%;border:1.5px dashed rgba(255,255,255,0.75);}
   .price-tag,.price-note{color:var(--ink-dim);}
-  .ai-note{color:var(--ink-dim);}</style>
+  .ai-note{color:var(--ink-dim);}  /* ===== Wide layout ===== */
+  @media (min-width:600px) and (max-width:899px){
+    .shell{max-width:720px;}
+  }
+  @media (min-width:900px){
+    .shell{max-width:none;}
+    .topbar{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:12px max(32px,calc((100vw - 1136px)/2));}
+    header.top{padding:0;flex:1 1 auto;min-width:0;}
+    .brand{font-size:11px;}
+    .pagetitle{font-size:22px;margin:3px 0 0;}
+    .pagetitle .sub{font-size:13px;}
+    nav.tabbar{padding:0;gap:8px;flex:0 0 auto;}
+    .tabbtn{flex:0 0 auto;flex-direction:row;gap:8px;padding:11px 18px;font-size:11px;letter-spacing:0.08em;}
+    .tabbtn svg{width:16px;height:16px;}
+    main{width:100%;max-width:1200px;margin:0 auto;padding:44px 32px 96px;}
+    section.screen.active{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:28px;align-items:start;}
+    section.screen.active > *{grid-column:1/-1;min-width:0;}
+
+    .eyebrow{margin-bottom:10px;}
+    .eyebrow .chip{font-size:12px;padding:8px 16px;}
+    #tab-angle1 .eyebrow::before,#tab-angle4 .eyebrow::before,#tab-angle5 .eyebrow::before,#tab-angle6 .eyebrow::before{font-size:76px;}
+    h2.h{font-size:clamp(32px,3.9vw,48px);margin-bottom:30px;}
+    h2.h::after{margin-top:18px;}
+    h3.h-sm{font-size:12.5px;}
+    .card{padding:26px;border-radius:24px;margin-bottom:24px;}
+    .hook-card{padding:0 26px 26px;}
+    .hook-card h3.h-sm{margin:0 -26px 20px;padding:16px 26px;}
+    .detail-card{padding:0 26px 12px;}
+    .detail-card h3.h-sm{margin:0 -26px 14px;padding:16px 26px;}
+    .hooklist li{font-size:15.5px;padding:14px 0;}
+    .scene-point,.scene-visual{font-size:14px;margin-top:6px;}
+    .point-list li{font-size:15px;}
+    .detail-name{font-size:16px;}
+    .detail-text,.detail-lead{font-size:14.5px;}
+    .script-line{font-size:15.5px;}
+    .ref-open{width:auto;min-width:0;margin-bottom:22px;padding:16px 26px;font-size:12.5px;}
+    .ref-open + .ref-open{margin-top:0;}
+    .refmodal-panel{max-width:600px;padding:26px 24px 22px;}
+    .hook-video{width:min(300px,100%);}
+
+    /* Product */
+    #tab-product > .hero{grid-column:4/10;margin-bottom:44px;box-shadow:0 30px 50px -28px rgba(18,19,43,0.45);}
+    #tab-product .routine-pair{display:contents;}
+    #tab-product .routine-col.day{grid-column:1/7;margin-bottom:24px;}
+    #tab-product .routine-col.night{grid-column:7/13;margin-bottom:24px;}
+    #tab-product .detail-card.day{grid-column:1/7;}
+    #tab-product .detail-card.night{grid-column:7/13;}
+    #tab-product .prod-thumb{width:96px;height:130px;}
+
+    /* Hero */
+    #tab-hero > .ref-open:nth-of-type(1){grid-column:1/7;}
+    #tab-hero > .ref-open:nth-of-type(2){grid-column:7/13;}
+    #tab-hero > .ref-open{width:100%;}
+    #tab-hero > .hook-card{grid-column:1/8;}
+    #tab-hero > .card:not(.hook-card){grid-column:8/13;}
+    #tab-hero .ref-thumb.hero-shot{width:min(180px,100%);}
+
+    /* Angle 1 */
+    #tab-angle1 > .ref-open{grid-column:1/6;grid-row:3;width:100%;}
+    #tab-angle1 > div:nth-of-type(1){grid-column:1/6;grid-row:4/span 2;}
+    #tab-angle1 > .price-wrap{grid-column:6/13;grid-row:4;padding-left:12px;}
+    #tab-angle1 > div:nth-of-type(3){grid-column:6/13;grid-row:5;margin-left:12px;}
+    #tab-angle1 > .ai-note{grid-row:6;}
+    #tab-angle1 .price-new{font-size:48px;}
+    #tab-angle1 .price-box{padding:28px 26px 28px 30px;}
+    #tab-angle1 .price-save{width:96px;height:96px;font-size:16px;}
+
+    /* Angle 2 */
+    #tab-angle4 .hooklist{display:grid;grid-template-columns:repeat(auto-fit,minmax(440px,1fr));gap:18px;}
+    #tab-angle4 .hooklist li:last-child:nth-child(odd){grid-column:1/-1;}
+    #tab-angle4 .hooklist li{border:1px solid var(--line);border-radius:20px;padding:20px;background:#fff;box-shadow:0 14px 26px -20px rgba(18,19,43,0.28);}
+    #tab-angle4 .photo-slot,#tab-angle4 .ref-thumb.flow-photo{flex:0 0 116px;width:116px;}
+
+    /* Angle 3 */
+    #tab-angle5 > .ref-open{grid-column:1/9;grid-row:3;width:auto;justify-self:start;}
+    #tab-angle5 > .price-grid{grid-column:1/9;gap:22px 14px;}
+    #tab-angle5 > .price-grid{grid-row:4;}
+    #tab-angle5 > .side-col{grid-column:9/13;grid-row:4;}
+    #tab-angle5 > .ai-note{grid-row:5;}
+    #tab-angle5 .scene-line{font-size:14.5px;padding:10px 12px;}
+    #tab-angle5 .tip-line{font-size:14px;margin-bottom:18px;}
+    #tab-angle5 .scene-num{width:28px;height:28px;font-size:14px;top:10px;left:10px;}
+
+    /* Angle 4 */
+    #tab-angle6 > .story{grid-column:1/7;grid-row:3/span 3;margin-bottom:24px;}
+    #tab-angle6 > .ref-open:nth-of-type(1){grid-column:7/13;grid-row:3;width:100%;}
+    #tab-angle6 > .ref-open:nth-of-type(2){grid-column:7/13;grid-row:4;width:100%;}
+    #tab-angle6 > .hook-card{grid-column:7/13;grid-row:5;}
+    #tab-angle6 > .ai-note{grid-row:6;}
+  }
+</style>
 </head>
 <body>
 <div class="shell">
@@ -740,6 +830,7 @@
         <p class="script-line">"Wait. For the price of these two&hellip; you get these three too!"</p>
         </div>
 
+      <div class="price-wrap">
       <p class="key-value-label">Key value</p>
       <div class="price-box">
         <div class="price-main">
@@ -750,6 +841,7 @@
       </div>
       <p class="price-tag">5 products · one routine</p>
       <p class="price-note">Since the discounted price may vary, please mention the price shown at the time you film the content.</p>
+      </div>
 
       <div class="card hook-card">
         <h3 class="h-sm">More Hook Lines</h3>
@@ -814,6 +906,7 @@
         </div>
       </div>
 
+      <div class="side-col">
       <p class="tip-line"><b>Tip 1</b>Keep your scene transitions fast. Cut quickly from one product to the next so the prices stack up with momentum.</p>
       <p class="tip-line"><b>Tip 2</b>Early on, squeeze out each product and show its texture up close, in an appealing way.</p>
 
@@ -823,6 +916,7 @@
           <button type="button" class="ref-thumb routine-shot" data-photo="images/routine-day.jpg" data-caption="AM &middot; Day routine" aria-label="View photo: Day routine"><img src="images/routine-day.jpg" alt="Day routine: Dual Barrier Creamy Toner, Pore + Dark Spot Brightening Cream, Clarifying Daily Sunscreen" loading="lazy"></button>
           <button type="button" class="ref-thumb routine-shot" data-photo="images/routine-night.jpg" data-caption="PM &middot; Night routine" aria-label="View photo: Night routine"><img src="images/routine-night.jpg" alt="Night routine: Dual Barrier Creamy Toner, Retinal Shot Tightening Dual Cream, Retinal Shot Tightening Booster" loading="lazy"></button>
         </div>
+      </div>
       </div>
       <p class="ai-note">Contains AI-generated imagery</p>
     </section>
