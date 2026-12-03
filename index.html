@@ -624,7 +624,17 @@
   }
   .price-save::before{content:"";position:absolute;inset:5px;border-radius:50%;border:1.5px dashed rgba(255,255,255,0.75);}
   .price-tag,.price-note{color:var(--ink-dim);}
-  .ai-note{color:var(--ink-dim);}</style>
+  .ai-note{color:var(--ink-dim);}  /* Angle 2 flow: big scene photo on top, scene note and script below, full width */
+  #tab-angle4 .hooklist li{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;align-items:baseline;padding:16px 0;}
+  #tab-angle4 .hooklist li > span:nth-child(2){display:contents;}
+  #tab-angle4 .scene-title{grid-column:2;}
+  #tab-angle4 .flow-row{grid-column:1/-1;display:block;margin-top:10px;}
+  #tab-angle4 .photo-slot,#tab-angle4 .ref-thumb.flow-photo{display:flex;width:100%;aspect-ratio:4/5;border-radius:16px;}
+  #tab-angle4 .photo-slot{font-size:13px;}
+  #tab-angle4 .ref-thumb.flow-photo img{object-position:center 30%;}
+  #tab-angle4 .flow-scene{display:block;margin-top:10px;font-size:12.5px;}
+  #tab-angle4 .flow-lines{grid-column:1/-1;margin-top:10px;}
+</style>
 </head>
 <body>
 <div class="shell">
