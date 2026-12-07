@@ -638,6 +638,11 @@
   #tab-angle4 .hooklist li#a2-step-1{position:relative;margin:10px 0 14px;padding:20px 14px 16px;border:2px solid var(--day);border-radius:18px;background:rgba(255,233,217,0.55);box-shadow:0 0 0 4px rgba(228,81,11,0.10), 0 14px 26px -16px rgba(228,81,11,0.55);}
   #tab-angle4 .hooklist li#a2-step-1::after{content:"HOOK";position:absolute;top:-12px;right:16px;padding:4px 12px;border-radius:999px;background:var(--day);color:#fff;font-family:var(--display);font-size:10px;font-weight:800;letter-spacing:0.14em;}
   #a2-step-7 .ref-thumb.flow-photo img{object-position:center 90%;}
+  /* Angle 3: mark the price stack as the video Hook */
+  #tab-angle5 .hook-wrap{position:relative;margin:14px 0 18px;padding:22px 12px 6px;border:2px solid var(--day);border-radius:18px;background:rgba(255,233,217,0.55);box-shadow:0 0 0 4px rgba(228,81,11,0.10), 0 14px 26px -16px rgba(228,81,11,0.55);}
+  #tab-angle5 .hook-wrap::after{content:"HOOK";position:absolute;top:-12px;right:16px;padding:4px 12px;border-radius:999px;background:var(--day);color:#fff;font-family:var(--display);font-size:10px;font-weight:800;letter-spacing:0.14em;}
+  #tab-angle5 .hook-note{margin:0 0 14px;font-size:12.5px;line-height:1.55;color:var(--ink-dim);}
+  #tab-angle5 .hook-note b{color:var(--day);}
   #tab-angle4 .flow-scene{display:block;margin-top:10px;font-size:12.5px;}
   #tab-angle4 .flow-lines{grid-column:1/-1;margin-top:10px;}
   /* Angle 2 step jump bar */
@@ -821,6 +826,8 @@
 
       <button type="button" class="ref-open" data-open="angle3LinksModal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5l5 2.5-5 2.5z"/></svg>Reference videos &middot; view all links</button>
 
+      <div class="hook-wrap">
+      <p class="hook-note"><b>This is the video's Hook.</b> Open with these 6 scenes in the first seconds, stacking up each price before the final reveal.</p>
       <div class="price-grid">
         <div class="price-scene">
           <button type="button" class="ref-thumb price-shot" data-photo="images/price-booster.jpg" data-caption="1 · $24 Retinal Shot Booster" aria-label="View photo: 1 · $24 Retinal Shot Booster"><img src="images/price-booster.jpg" alt="Retinal Shot Booster" loading="lazy"><span class="scene-num">1</span></button>
@@ -846,6 +853,7 @@
           <button type="button" class="ref-thumb price-shot" data-photo="images/price-set.jpg" data-caption="6 · All 5 products · $123" aria-label="View photo: 6 · All 5 products · $123"><img src="images/price-set.jpg" alt="All 5 products" loading="lazy"><span class="scene-num">6</span></button>
           <p class="scene-line">&ldquo;This set has all 5 full-size products for <b>$123</b>, and right now it's a limited-time <b>Holiday Special</b> mega sale. I can't believe this price!&rdquo;</p>
         </div>
+      </div>
       </div>
 
       <div class="side-col">
