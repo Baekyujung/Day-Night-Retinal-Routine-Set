@@ -657,6 +657,17 @@
   #tab-angle8 .split-lines .scene-line{font-size:13px;line-height:1.5;padding:10px 12px;}
   #tab-angle8 .split-lines .scene-line:nth-child(2) b:first-of-type{color:var(--day);}
   #tab-angle8 .split-lines .scene-line:nth-child(2) b:last-of-type{color:var(--night);}
+  /* Product tab: animated border around the hero photo */
+  @property --hero-angle{syntax:'<angle>';inherits:false;initial-value:0deg;}
+  @keyframes heroSpin{to{--hero-angle:360deg;}}
+  @keyframes heroGlow{0%,100%{opacity:0.5;}50%{opacity:0.95;}}
+  #tab-product > .hero,#tab-product > .hero::before{
+    background:conic-gradient(from var(--hero-angle),#E4510B,#FFC9A0,#9A92FF,#4A3AFF,#9A92FF,#FFC9A0,#E4510B);
+  }
+  #tab-product > .hero{position:relative;isolation:isolate;padding:5px;border:none;border-radius:25px;overflow:visible;box-shadow:none;animation:heroSpin 4s linear infinite;}
+  #tab-product > .hero::before{content:"";position:absolute;inset:-7px;z-index:-1;border-radius:32px;filter:blur(16px);animation:heroSpin 4s linear infinite, heroGlow 2.4s ease-in-out infinite;}
+  #tab-product > .hero img{border-radius:20px;}
+  @media (prefers-reduced-motion:reduce){#tab-product > .hero,#tab-product > .hero::before{animation:none;}}
   /* Tab bar: with 8 tabs, scroll sideways instead of squeezing the labels */
   nav.tabbar{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
   nav.tabbar::-webkit-scrollbar{display:none;}
