@@ -545,7 +545,7 @@
   .eyebrow .chip{padding:6px 12px;border-radius:999px;font-family:var(--display);font-size:10.5px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;}
   .chip.day{background:var(--day);color:#fff;}
   .chip.night{background:var(--night);color:#fff;}
-  #tab-angle1 .eyebrow::before,#tab-angle4 .eyebrow::before,#tab-angle5 .eyebrow::before,#tab-angle7 .eyebrow::before,#tab-angle6 .eyebrow::before{
+  #tab-angle1 .eyebrow::before,#tab-angle4 .eyebrow::before,#tab-angle5 .eyebrow::before,#tab-angle7 .eyebrow::before,#tab-angle8 .eyebrow::before,#tab-angle6 .eyebrow::before{
     font-family:var(--display);font-weight:900;font-size:46px;line-height:0.85;color:#D9D5FF;
     letter-spacing:-0.02em;
   }
@@ -553,6 +553,7 @@
   #tab-angle4 .eyebrow::before{content:"02";}
   #tab-angle5 .eyebrow::before{content:"03";}
   #tab-angle7 .eyebrow::before{content:"04";}
+  #tab-angle8 .eyebrow::before{content:"05";}
   #tab-angle6 .eyebrow::before{content:"06";}
   h2.h{
     font-family:var(--display);font-weight:900;text-transform:none;
@@ -640,10 +641,27 @@
   #tab-angle4 .hooklist li#a2-step-1::after{content:"HOOK";position:absolute;top:-12px;right:16px;padding:4px 12px;border-radius:999px;background:var(--day);color:#fff;font-family:var(--display);font-size:10px;font-weight:800;letter-spacing:0.14em;}
   #a2-step-7 .ref-thumb.flow-photo img{object-position:center 90%;}
   /* Angle 3: mark the price stack as the video Hook */
-  #tab-angle5 .hook-wrap,#tab-angle7 .hook-wrap{position:relative;margin:14px 0 18px;padding:22px 12px 6px;border:2px solid var(--day);border-radius:18px;background:rgba(255,233,217,0.55);box-shadow:0 0 0 4px rgba(228,81,11,0.10), 0 14px 26px -16px rgba(228,81,11,0.55);}
-  #tab-angle5 .hook-wrap::after,#tab-angle7 .hook-wrap::after{content:"HOOK";position:absolute;top:-12px;right:16px;padding:4px 12px;border-radius:999px;background:var(--day);color:#fff;font-family:var(--display);font-size:10px;font-weight:800;letter-spacing:0.14em;}
-  #tab-angle5 .hook-note,#tab-angle7 .hook-note{margin:0 0 14px;font-size:12.5px;line-height:1.55;color:var(--ink-dim);}
-  #tab-angle5 .hook-note b,#tab-angle7 .hook-note b{color:var(--day);}
+  #tab-angle5 .hook-wrap,#tab-angle7 .hook-wrap,#tab-angle8 .hook-wrap{position:relative;margin:14px 0 18px;padding:22px 12px 6px;border:2px solid var(--day);border-radius:18px;background:rgba(255,233,217,0.55);box-shadow:0 0 0 4px rgba(228,81,11,0.10), 0 14px 26px -16px rgba(228,81,11,0.55);}
+  #tab-angle5 .hook-wrap::after,#tab-angle7 .hook-wrap::after,#tab-angle8 .hook-wrap::after{content:"HOOK";position:absolute;top:-12px;right:16px;padding:4px 12px;border-radius:999px;background:var(--day);color:#fff;font-family:var(--display);font-size:10px;font-weight:800;letter-spacing:0.14em;}
+  #tab-angle5 .hook-note,#tab-angle7 .hook-note,#tab-angle8 .hook-note{margin:0 0 14px;font-size:12.5px;line-height:1.55;color:var(--ink-dim);}
+  #tab-angle5 .hook-note b,#tab-angle7 .hook-note b,#tab-angle8 .hook-note b{color:var(--day);}
+  /* Angle 5: split-face Hook */
+  #tab-angle8 .split-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:12px;}
+  #tab-angle8 .split-item{display:flex;flex-direction:column;gap:8px;min-width:0;}
+  #tab-angle8 .ref-thumb.split-shot{position:relative;width:100%;aspect-ratio:4/5;border-radius:14px;}
+  #tab-angle8 .ref-thumb.split-shot img{object-position:center;}
+  #tab-angle8 .split-day,#tab-angle8 .split-night{position:absolute;bottom:8px;padding:3px 8px;border-radius:999px;color:#fff;font-family:var(--display);font-size:9.5px;font-weight:800;letter-spacing:0.1em;box-shadow:0 2px 6px rgba(18,19,43,0.3);}
+  #tab-angle8 .split-day{left:8px;background:var(--day);}
+  #tab-angle8 .split-night{right:8px;background:var(--night);}
+  #tab-angle8 .split-lines{display:flex;flex-direction:column;gap:8px;margin-bottom:14px;}
+  #tab-angle8 .split-lines .scene-line{font-size:13px;line-height:1.5;padding:10px 12px;}
+  #tab-angle8 .split-lines .scene-line:nth-child(2) b:first-of-type{color:var(--day);}
+  #tab-angle8 .split-lines .scene-line:nth-child(2) b:last-of-type{color:var(--night);}
+  #tab-angle8 .split-flow{margin:0;padding-left:20px;font-size:13px;line-height:1.7;color:var(--ink);}
+  /* Tab bar: with 8 tabs, scroll sideways instead of squeezing the labels */
+  nav.tabbar{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
+  nav.tabbar::-webkit-scrollbar{display:none;}
+  nav.tabbar .tabbtn{flex:0 0 auto;min-width:64px;padding-left:10px;padding-right:10px;}
   #tab-angle4 .flow-scene{display:block;margin-top:10px;font-size:12.5px;}
   #tab-angle4 .flow-lines{grid-column:1/-1;margin-top:10px;}
   /* Angle 2 step jump bar */
@@ -691,6 +709,10 @@
     <button class="tabbtn" data-tab="angle7" data-title="Angle 4 · Price stack on your face" data-sub="Squeeze each product onto your face and call out its price">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16v4M17 18h4"/></svg>
       Angle 4
+    </button>
+    <button class="tabbtn" data-tab="angle8" data-title="Angle 5 &middot; Split-face routine" data-sub="Split your face in half to show Day &amp; Night care in one set">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/><path d="M12 12h0"/></svg>
+      Angle 5
     </button>
     <button class="tabbtn" data-tab="angle6" data-title="Angle 6 · Pore &amp; wrinkle care" data-sub="Relate to pore and fine-line worries, then show celeb and review proof">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20.5s-7-4.4-7-10a4 4 0 0 1 7-2.6 4 4 0 0 1 7 2.6c0 5.6-7 10-7 10z"/></svg>
@@ -928,6 +950,42 @@
       <p class="ai-note">Contains AI-generated imagery</p>
     </section>
 
+    <!-- ============ ANGLE 5 ============ -->
+    <section class="screen" id="tab-angle8">
+      <span class="eyebrow"><span class="chip day">Angle 5 &middot; Split-face routine</span></span>
+      <h2 class="h">Split your face in half to show <mark>Day &amp; Night care in one set</mark></h2>
+
+      <div class="hook-wrap">
+      <p class="hook-note"><b>This is the video's Hook.</b> Draw a line down the middle of your face, then dot the Day products on one side and the Night products on the other. End on the finished split face.</p>
+      <div class="split-pair">
+        <div class="split-item">
+          <button type="button" class="ref-thumb split-shot" data-photo="images/split-hook-1.jpg" data-caption="1 &middot; Dot the products on each side of the line" aria-label="View photo: Dot the products on each side of the line"><img src="images/split-hook-1.jpg" alt="Face split down the middle, applying products on each side" loading="lazy"><span class="scene-num">1</span><span class="split-day">DAY</span><span class="split-night">NIGHT</span></button>
+          <p class="scene-line">Dot the products on each side of the line</p>
+        </div>
+        <div class="split-item">
+          <button type="button" class="ref-thumb split-shot" data-photo="images/split-hook-2.jpg" data-caption="2 &middot; Show the finished split face" aria-label="View photo: Show the finished split face"><img src="images/split-hook-2.jpg" alt="Finished split face with Day products on one side and Night products on the other" loading="lazy"><span class="scene-num">2</span><span class="split-day">DAY</span><span class="split-night">NIGHT</span></button>
+          <p class="scene-line">Show the finished split face</p>
+        </div>
+      </div>
+      <div class="split-lines">
+        <p class="scene-line">&ldquo;This one set takes care of <b>all my skin concerns</b>.&rdquo;</p>
+        <p class="scene-line">&ldquo;This side is my <b>Day</b> care for dark spots and uneven tone. This side is my <b>Night</b> care for wrinkles and firmness.&rdquo;</p>
+        <p class="scene-line">&ldquo;You don't need a dermatologist for high-performance care. This <b>one set</b> does it all.&rdquo;</p>
+      </div>
+      </div>
+
+      <p class="tip-line"><b>Tip</b>Draw the center line first, then dot the products on each side so the Day and Night split is easy to read on camera.</p>
+
+      <div class="card">
+        <h3 class="h-sm">After the Hook &middot; What comes next</h3>
+        <ol class="split-flow">
+          <li>Explain the <b>Day</b> routine.</li>
+          <li>Explain the <b>Night</b> routine.</li>
+          <li>Explain what each product does.</li>
+        </ol>
+      </div>
+      <p class="ai-note">Contains AI-generated imagery</p>
+    </section>
     <!-- ============ ANGLE 6 ============ -->
     <section class="screen" id="tab-angle6">
       <span class="eyebrow"><span class="chip night">Angle 6 · Pore &amp; wrinkle care</span></span>
@@ -1099,6 +1157,8 @@
       pageSub.innerHTML = btn.dataset.sub;
       document.querySelector('main').scrollTo(0,0);
       window.scrollTo(0,0);
+      const bar = btn.parentElement, br = btn.getBoundingClientRect(), nr = bar.getBoundingClientRect();
+      bar.scrollTo({ left: bar.scrollLeft + (br.left - nr.left) - (nr.width - br.width) / 2, behavior: 'smooth' });
     });
   });
 
