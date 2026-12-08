@@ -668,6 +668,21 @@
   #tab-product > .hero::before{content:"";position:absolute;inset:-7px;z-index:-1;border-radius:32px;filter:blur(16px);animation:heroSpin 4s linear infinite, heroGlow 2.4s ease-in-out infinite;}
   #tab-product > .hero img{border-radius:20px;}
   @media (prefers-reduced-motion:reduce){#tab-product > .hero,#tab-product > .hero::before{animation:none;}}
+  /* Reference video buttons: gentle float, shine sweep and pulse ring */
+  @keyframes refFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-4px);}}
+  @keyframes refShine{0%{background-position:150% 0;}55%,100%{background-position:-50% 0;}}
+  @keyframes refRing{0%{box-shadow:0 0 0 0 rgba(228,81,11,0.5);}70%,100%{box-shadow:0 0 0 12px rgba(228,81,11,0);}}
+  .ref-open,.ref-open + .ref-open{
+    position:relative;
+    background-image:linear-gradient(110deg,transparent 35%,rgba(255,255,255,0.28) 50%,transparent 65%);
+    background-size:250% 100%;background-repeat:no-repeat;background-position:150% 0;
+    animation:refFloat 3.2s ease-in-out infinite, refShine 3.2s ease-in-out infinite;
+  }
+  .ref-open::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;animation:refRing 2.4s ease-out infinite;}
+  .ref-open + .ref-open{animation-delay:-1.6s,-1.6s;}
+  .ref-open + .ref-open::before{animation-delay:-1.2s;}
+  .ref-open:active{animation-play-state:paused;}
+  @media (prefers-reduced-motion:reduce){.ref-open,.ref-open + .ref-open,.ref-open::before{animation:none;}}
   /* Tab bar: with 8 tabs, scroll sideways instead of squeezing the labels */
   nav.tabbar{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
   nav.tabbar::-webkit-scrollbar{display:none;}
