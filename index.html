@@ -545,7 +545,7 @@
   .eyebrow .chip{padding:6px 12px;border-radius:999px;font-family:var(--display);font-size:10.5px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;}
   .chip.day{background:var(--day);color:#fff;}
   .chip.night{background:var(--night);color:#fff;}
-  #tab-angle1 .eyebrow::before,#tab-angle4 .eyebrow::before,#tab-angle5 .eyebrow::before,#tab-angle7 .eyebrow::before,#tab-angle8 .eyebrow::before,#tab-angle6 .eyebrow::before{
+  #tab-angle1 .eyebrow::before,#tab-angle4 .eyebrow::before,#tab-angle5 .eyebrow::before,#tab-angle7 .eyebrow::before,#tab-angle8 .eyebrow::before,#tab-angle6 .eyebrow::before,#tab-angle9 .eyebrow::before{
     font-family:var(--display);font-weight:900;font-size:46px;line-height:0.85;color:#D9D5FF;
     letter-spacing:-0.02em;
   }
@@ -555,6 +555,7 @@
   #tab-angle7 .eyebrow::before{content:"04";}
   #tab-angle8 .eyebrow::before{content:"05";}
   #tab-angle6 .eyebrow::before{content:"06";}
+  #tab-angle9 .eyebrow::before{content:"07";}
   h2.h{
     font-family:var(--display);font-weight:900;text-transform:none;
     font-size:23px;line-height:1.16;letter-spacing:-0.02em;margin:0 0 18px;
@@ -641,8 +642,8 @@
   #tab-angle4 .hooklist li#a2-step-1::after{content:"HOOK";position:absolute;top:-12px;right:16px;padding:4px 12px;border-radius:999px;background:var(--day);color:#fff;font-family:var(--display);font-size:10px;font-weight:800;letter-spacing:0.14em;}
   #a2-step-7 .ref-thumb.flow-photo img{object-position:center 90%;}
   /* Angle 3: mark the price stack as the video Hook */
-  #tab-angle5 .hook-wrap,#tab-angle7 .hook-wrap,#tab-angle8 .hook-wrap{position:relative;margin:14px 0 18px;padding:22px 12px 6px;border:2px solid var(--day);border-radius:18px;background:rgba(255,233,217,0.55);box-shadow:0 0 0 4px rgba(228,81,11,0.10), 0 14px 26px -16px rgba(228,81,11,0.55);}
-  #tab-angle5 .hook-wrap::after,#tab-angle7 .hook-wrap::after,#tab-angle8 .hook-wrap::after{content:"HOOK";position:absolute;top:-12px;right:16px;padding:4px 12px;border-radius:999px;background:var(--day);color:#fff;font-family:var(--display);font-size:10px;font-weight:800;letter-spacing:0.14em;}
+  #tab-angle5 .hook-wrap,#tab-angle7 .hook-wrap,#tab-angle8 .hook-wrap,#tab-angle9 .hook-wrap{position:relative;margin:14px 0 18px;padding:22px 12px 6px;border:2px solid var(--day);border-radius:18px;background:rgba(255,233,217,0.55);box-shadow:0 0 0 4px rgba(228,81,11,0.10), 0 14px 26px -16px rgba(228,81,11,0.55);}
+  #tab-angle5 .hook-wrap::after,#tab-angle7 .hook-wrap::after,#tab-angle8 .hook-wrap::after,#tab-angle9 .hook-wrap::after{content:"HOOK";position:absolute;top:-12px;right:16px;padding:4px 12px;border-radius:999px;background:var(--day);color:#fff;font-family:var(--display);font-size:10px;font-weight:800;letter-spacing:0.14em;}
   #tab-angle5 .hook-note,#tab-angle7 .hook-note,#tab-angle8 .hook-note{margin:0 0 14px;font-size:12.5px;line-height:1.55;color:var(--ink-dim);}
   #tab-angle5 .hook-note b,#tab-angle7 .hook-note b,#tab-angle8 .hook-note b{color:var(--day);}
   /* Angle 5: split-face Hook */
@@ -709,6 +710,29 @@
   .card.after-hook::after{content:"NEXT";position:absolute;top:-13px;right:16px;padding:4px 14px;border-radius:999px;background:var(--night);color:#fff;font-family:var(--display);font-size:10px;font-weight:800;letter-spacing:0.14em;}
   .card.after-hook h3.h-sm{margin:0 0 12px;font-size:12.5px;line-height:1.45;letter-spacing:0.07em;color:var(--night);}
   @media (prefers-reduced-motion:reduce){.card.after-hook{animation:none;}}
+  /* Angle 7: Guess My Nighttime Duo */
+  #tab-angle9 .duo-hook{padding:22px 12px 14px;text-align:center;}
+  #tab-angle9 .duo-label{display:inline-block;margin:0 0 12px;padding:6px 14px;border-radius:999px;background:var(--ink);color:#fff;font-family:var(--display);font-size:11.5px;font-weight:800;letter-spacing:0.04em;text-transform:none;}
+  #tab-angle9 .duo-player{display:block;width:min(300px,100%);aspect-ratio:9/16;margin:0 auto;border-radius:14px;background:#14111c;object-fit:contain;}
+  #tab-angle9 .duo-howto{margin-top:4px;}
+  #tab-angle9 .duo-steps{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-direction:column;gap:12px;}
+  #tab-angle9 .duo-steps li{display:flex;gap:10px;align-items:flex-start;}
+  #tab-angle9 .duo-n{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--night);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:12px;font-weight:800;margin-top:1px;}
+  #tab-angle9 .duo-steps p{margin:0;font-size:13.5px;line-height:1.55;color:var(--ink);}
+  #tab-angle9 .duo-steps b{color:var(--day);font-weight:800;}
+  #tab-angle9 .duo-howto .tip-line{margin-bottom:0;}
+  #tab-angle9 .duo-section{display:flex;align-items:center;gap:10px;margin:22px 0 12px;font-family:var(--display);font-size:13px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink);}
+  #tab-angle9 .duo-section::before,#tab-angle9 .duo-section::after{content:"";flex:1;height:1.5px;background:var(--ink);opacity:0.2;}
+  #tab-angle9 .duo-scenes{display:flex;flex-direction:column;gap:14px;margin-bottom:12px;}
+  #tab-angle9 .duo-scene{padding:14px;border:1.5px solid var(--ink);border-radius:18px;background:#fff;box-shadow:0 12px 24px -18px rgba(17,22,51,0.45);}
+  #tab-angle9 .duo-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;}
+  #tab-angle9 .duo-sn{padding:4px 12px;border-radius:999px;background:var(--night);color:#fff;font-family:var(--display);font-size:10.5px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;}
+  #tab-angle9 .duo-time{padding:4px 10px;border-radius:999px;background:var(--day-dim);color:var(--day);font-family:var(--display);font-size:10.5px;font-weight:800;letter-spacing:0.04em;}
+  #tab-angle9 .duo-scene h4{margin:0 0 10px;font-family:var(--display);font-size:15.5px;font-weight:800;line-height:1.3;color:var(--ink);}
+  #tab-angle9 .duo-row{margin-top:10px;}
+  #tab-angle9 .duo-k{display:block;margin-bottom:4px;font-family:var(--display);font-size:10.5px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--night);}
+  #tab-angle9 .duo-row > p{margin:0;font-size:13.5px;line-height:1.55;color:var(--ink);}
+  #tab-angle9 .duo-row > p.scene-line{font-size:13.5px;line-height:1.5;padding:10px 12px;}
   /* Tab bar: with 8 tabs, scroll sideways instead of squeezing the labels */
   nav.tabbar{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
   nav.tabbar::-webkit-scrollbar{display:none;}
@@ -768,6 +792,10 @@
     <button class="tabbtn" data-tab="angle6" data-title="Angle 6 · Pore &amp; wrinkle care" data-sub="Relate to pore and fine-line worries, then show celeb and review proof">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20.5s-7-4.4-7-10a4 4 0 0 1 7-2.6 4 4 0 0 1 7 2.6c0 5.6-7 10-7 10z"/></svg>
       Angle 6
+    </button>
+    <button class="tabbtn" data-tab="angle9" data-title="Angle 7 &middot; Guess My Nighttime Duo &#127769;" data-sub="Open with a guessing game, then show the nighttime and morning routines">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      Angle 7
     </button>
   </nav>
   </div>
@@ -1064,6 +1092,54 @@
         </ul>
       </div>
       <p class="ai-note">Contains AI-generated imagery</p>
+    </section>
+    <!-- ============ ANGLE 7 ============ -->
+    <section class="screen" id="tab-angle9">
+      <span class="eyebrow"><span class="chip night">Angle 7 &middot; Guess My Nighttime Duo</span></span>
+      <h2 class="h">Guess My <mark>Nighttime Duo</mark>&nbsp;&#127769;</h2>
+
+      <div class="hook-wrap duo-hook">
+        <p class="duo-label">Hook example &middot; 5.5 sec</p>
+        <video class="duo-player" autoplay muted loop controls playsinline preload="auto" poster="images/duo-reveal-poster.jpg" src="videos/celimax-retinal-duo-reveal.mp4"></video>
+      </div>
+
+      <div class="card duo-howto">
+        <h3 class="h-sm">Film the hook</h3>
+        <ol class="duo-steps">
+          <li><span class="duo-n">1</span><p><b>Set up the shot.</b> Film straight down with all five labels facing the camera. From left to right: toner, retinal booster, brightening cream, retinal dual cream, sunscreen.</p></li>
+          <li><span class="duo-n">2</span><p><b>Give viewers a moment to guess.</b> Show the question from the first frame. Bring both hands in from the bottom, hover over the products, and pause for a beat.</p></li>
+          <li><span class="duo-n">3</span><p><b>Reveal both at once.</b> Pick up the booster with your left hand and the dual cream with your right. Keep both labels visible and switch to the answer text as you lift them.</p></li>
+        </ol>
+        <p class="tip-line"><b>Filming tip</b>After you lift the duo out of frame, keep recording the three products left on the counter for two seconds. You'll use that shot later.</p>
+      </div>
+
+      <h3 class="duo-section"><span>After the hook</span></h3>
+      <div class="duo-scenes">
+        <article class="duo-scene">
+          <div class="duo-head"><span class="duo-sn">Scene 1</span><span class="duo-time">5.5&ndash;15 sec</span></div>
+          <h4>Show how you use the nighttime duo</h4>
+          <div class="duo-row"><span class="duo-k">What to film</span><p>Cut from the overhead reveal to a close-up of you holding the same two products. Tap a small amount of the booster onto a specific area, such as your forehead. Then show the two textures from one pump of the dual cream and smooth it over your face.</p></div>
+          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;I tap the booster right here on my forehead. Then I use the dual cream all over.&rdquo;</p></div>
+        </article>
+        <article class="duo-scene">
+          <div class="duo-head"><span class="duo-sn">Scene 2</span><span class="duo-time">15&ndash;18 sec</span></div>
+          <h4>What about the other three?</h4>
+          <div class="duo-row"><span class="duo-k">What to film</span><p>Use the overhead shot you saved earlier. Let viewers see the three products left on the counter. Cut to morning light as your hand reaches for the toner.</p></div>
+          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;And the other three? I'll show you in the morning.&rdquo;</p></div>
+        </article>
+        <article class="duo-scene">
+          <div class="duo-head"><span class="duo-sn">Scene 3</span><span class="duo-time">18&ndash;25 sec</span></div>
+          <h4>Show the morning routine</h4>
+          <div class="duo-row"><span class="duo-k">What to film</span><p>Film three quick clips: pat in the creamy toner, apply the brightening cream, then finish with sunscreen. Show each product going onto your skin.</p></div>
+          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;In the morning, I start with the creamy toner, follow with the brightening cream, and finish with SPF.&rdquo;</p></div>
+        </article>
+        <article class="duo-scene">
+          <div class="duo-head"><span class="duo-sn">Scene 4</span><span class="duo-time">25&ndash;30 sec</span></div>
+          <h4>Bring it back to the set</h4>
+          <div class="duo-row"><span class="duo-k">What to film</span><p>Return to the opening overhead shot. This time, group the three morning products together and the two nighttime products together, with the open Day &amp; Night Set box beside them.</p></div>
+          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;My morning routine and my nighttime retinal duo all come in this one box.&rdquo;</p></div>
+        </article>
+      </div>
     </section>    <!-- ============ HERO CONTENT ============ -->
     <section class="screen" id="tab-hero">
       <span class="eyebrow"><span class="chip day">Hero content</span></span>
