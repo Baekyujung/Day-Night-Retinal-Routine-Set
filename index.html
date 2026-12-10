@@ -720,7 +720,12 @@
   #tab-angle9 .duo-points{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;}
   #tab-angle9 .duo-points li{position:relative;padding-left:16px;font-size:13.5px;line-height:1.55;color:var(--ink);}
   #tab-angle9 .duo-points li::before{content:"";position:absolute;left:2px;top:0.62em;width:6px;height:6px;border-radius:50%;background:var(--night);}
-  #tab-angle9 .duo-points b{color:var(--day);font-weight:800;}  #tab-angle9 .duo-row > p.scene-line{font-size:13.5px;line-height:1.5;padding:10px 12px;}
+  #tab-angle9 .duo-points b{color:var(--day);font-weight:800;}  #tab-angle9 .duo-ref{display:flex;align-items:center;gap:12px;margin:2px 0 12px;padding:8px;border:1px dashed var(--night);border-radius:14px;background:#F4F2FF;}
+  #tab-angle9 .duo-ref .ref-thumb{flex:0 0 64px;width:64px;aspect-ratio:4/5;border-radius:10px;}
+  #tab-angle9 .duo-ref .ref-thumb img{object-position:center 30%;}
+  #tab-angle9 .duo-ref p{margin:0;font-size:12.5px;line-height:1.5;color:var(--ink);}
+  #tab-angle9 .duo-ref p b{display:block;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--night);margin-bottom:2px;}
+  #tab-angle9 .duo-row > p.scene-line{font-size:13.5px;line-height:1.5;padding:10px 12px;}
   /* Tab bar: with 8 tabs, scroll sideways instead of squeezing the labels */
   nav.tabbar{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
   nav.tabbar::-webkit-scrollbar{display:none;}
@@ -910,6 +915,10 @@
               <li><b>Retinal Shot Booster:</b> a small amount on targeted spots, like around the eyes, on the forehead, and along smile lines.</li>
               <li><b>Retinal Dual Cream:</b> all over the face and on wider areas, like the neck.</li>
             </ul>
+          </div>
+          <div class="duo-ref">
+            <button type="button" class="ref-thumb" data-photo="images/duo-apply-map.jpg" data-caption="Where to apply each product" aria-label="View photo: Where to apply each product"><img src="images/duo-apply-map.jpg" alt="Face map showing where to apply each product" loading="lazy"></button>
+            <p><b>Reference photo</b>Not sure where each product goes? Use this face map as a guide. Tap to enlarge.</p>
           </div>
           <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;I dab a little booster around my eyes, on my forehead, and on my smile lines. Then I use the dual cream all over my face and neck.&rdquo;</p></div>
         </article>
