@@ -545,17 +545,16 @@
   .eyebrow .chip{padding:6px 12px;border-radius:999px;font-family:var(--display);font-size:10.5px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;}
   .chip.day{background:var(--day);color:#fff;}
   .chip.night{background:var(--night);color:#fff;}
-  #tab-angle1 .eyebrow::before,#tab-angle4 .eyebrow::before,#tab-angle5 .eyebrow::before,#tab-angle7 .eyebrow::before,#tab-angle8 .eyebrow::before,#tab-angle6 .eyebrow::before,#tab-angle9 .eyebrow::before{
+  #tab-angle1 .eyebrow::before,#tab-angle5 .eyebrow::before,#tab-angle7 .eyebrow::before,#tab-angle8 .eyebrow::before,#tab-angle6 .eyebrow::before,#tab-angle9 .eyebrow::before{
     font-family:var(--display);font-weight:900;font-size:46px;line-height:0.85;color:#D9D5FF;
     letter-spacing:-0.02em;
   }
   #tab-angle1 .eyebrow::before{content:"01";}
-  #tab-angle4 .eyebrow::before{content:"02";}
   #tab-angle5 .eyebrow::before{content:"03";}
   #tab-angle7 .eyebrow::before{content:"04";}
   #tab-angle8 .eyebrow::before{content:"05";}
   #tab-angle6 .eyebrow::before{content:"06";}
-  #tab-angle9 .eyebrow::before{content:"07";}
+  #tab-angle9 .eyebrow::before{content:"02";}
   h2.h{
     font-family:var(--display);font-weight:900;text-transform:none;
     font-size:23px;line-height:1.16;letter-spacing:-0.02em;margin:0 0 18px;
@@ -627,20 +626,7 @@
   }
   .price-save::before{content:"";position:absolute;inset:5px;border-radius:50%;border:1.5px dashed rgba(255,255,255,0.75);}
   .price-tag,.price-note{color:var(--ink-dim);}
-  .ai-note{color:var(--ink-dim);}  /* Angle 2 flow: big scene photo on top, scene note and script below, full width */
-  #tab-angle4 .hooklist li{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;align-items:baseline;padding:16px 0;}
-  #tab-angle4 .hooklist li > span:nth-child(2){display:contents;}
-  #tab-angle4 .scene-title{grid-column:2;}
-  #tab-angle4 .flow-row{grid-column:1/-1;display:block;margin-top:10px;}
-  #tab-angle4 .photo-slot,#tab-angle4 .ref-thumb.flow-photo{display:flex;width:200px;max-width:100%;margin:0 auto;aspect-ratio:3/4;border-radius:16px;}
-  #tab-angle4 .photo-slot{font-size:13px;}
-  #tab-angle4 .ref-thumb.flow-photo img{object-position:center 30%;}
-  #a2-step-4 .ref-thumb.flow-photo img{object-position:center 60%;}
-  #a2-step-6 .ref-thumb.flow-photo img{object-position:center 55%;}
-  /* Angle 2: highlight the Hook step */
-  #tab-angle4 .hooklist li#a2-step-1{position:relative;margin:10px 0 14px;padding:20px 14px 16px;border:2px solid var(--day);border-radius:18px;background:rgba(255,233,217,0.55);box-shadow:0 0 0 4px rgba(228,81,11,0.10), 0 14px 26px -16px rgba(228,81,11,0.55);}
-  #tab-angle4 .hooklist li#a2-step-1::after{content:"HOOK";position:absolute;top:-12px;right:16px;padding:4px 12px;border-radius:999px;background:var(--day);color:#fff;font-family:var(--display);font-size:10px;font-weight:800;letter-spacing:0.14em;}
-  #a2-step-7 .ref-thumb.flow-photo img{object-position:center 90%;}
+  .ai-note{color:var(--ink-dim);}
   /* Angle 3: mark the price stack as the video Hook */
   #tab-angle5 .hook-wrap,#tab-angle7 .hook-wrap,#tab-angle8 .hook-wrap,#tab-angle9 .hook-wrap{position:relative;margin:14px 0 18px;padding:22px 12px 6px;border:2px solid var(--day);border-radius:18px;background:rgba(255,233,217,0.55);box-shadow:0 0 0 4px rgba(228,81,11,0.10), 0 14px 26px -16px rgba(228,81,11,0.55);}
   #tab-angle5 .hook-wrap::after,#tab-angle7 .hook-wrap::after,#tab-angle8 .hook-wrap::after,#tab-angle9 .hook-wrap::after{content:"HOOK";position:absolute;top:-12px;right:16px;padding:4px 12px;border-radius:999px;background:var(--day);color:#fff;font-family:var(--display);font-size:10px;font-weight:800;letter-spacing:0.14em;}
@@ -710,7 +696,7 @@
   .card.after-hook::after{content:"NEXT";position:absolute;top:-13px;right:16px;padding:4px 14px;border-radius:999px;background:var(--night);color:#fff;font-family:var(--display);font-size:10px;font-weight:800;letter-spacing:0.14em;}
   .card.after-hook h3.h-sm{margin:0 0 12px;font-size:12.5px;line-height:1.45;letter-spacing:0.07em;color:var(--night);}
   @media (prefers-reduced-motion:reduce){.card.after-hook{animation:none;}}
-  /* Angle 7: Guess My Nighttime Duo */
+  /* Angle 2: Guess My Nighttime Duo */
   #tab-angle9 .duo-hook{padding:22px 12px 14px;text-align:center;}
   #tab-angle9 .duo-label{display:inline-block;margin:0 0 12px;padding:6px 14px;border-radius:999px;background:var(--ink);color:#fff;font-family:var(--display);font-size:11.5px;font-weight:800;letter-spacing:0.04em;text-transform:none;}
   #tab-angle9 .duo-player{display:block;width:min(300px,100%);aspect-ratio:9/16;margin:0 auto;border-radius:14px;background:#14111c;object-fit:contain;}
@@ -737,15 +723,6 @@
   nav.tabbar{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
   nav.tabbar::-webkit-scrollbar{display:none;}
   nav.tabbar .tabbtn{flex:0 0 auto;min-width:64px;padding-left:10px;padding-right:10px;}
-  #tab-angle4 .flow-scene{display:block;margin-top:10px;font-size:12.5px;}
-  #tab-angle4 .flow-lines{grid-column:1/-1;margin-top:10px;}
-  /* Angle 2 step jump bar */
-  .step-jump{position:sticky;top:var(--topbar-h,150px);z-index:20;display:flex;align-items:center;gap:6px;padding:7px 10px;margin:0 0 14px;background:rgba(255,255,255,0.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:999px;box-shadow:0 10px 20px -14px rgba(18,19,43,0.45);}
-  .step-jump-label{flex:0 0 auto;margin:0 4px 0 6px;font-family:var(--display);font-size:9px;font-weight:800;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink-dim);}
-  .step-jump a{flex:1;min-width:0;display:grid;place-items:center;height:30px;border-radius:999px;background:var(--night-dim);color:var(--night);font-family:var(--display);font-size:12px;font-weight:800;text-decoration:none;transition:background .15s ease,color .15s ease,transform .12s ease;}
-  .step-jump a:active{transform:scale(0.92);}
-  .step-jump a.on{background:var(--night);color:#fff;}
-  #tab-angle4 .hooklist li{scroll-margin-top:calc(var(--topbar-h,150px) + 64px);}
 </style>
 </head>
 <body>
@@ -773,8 +750,8 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l2.5 5.2 5.8.8-4.2 4 1 5.8L12 16l-5.1 2.8 1-5.8-4.2-4 5.8-.8z"/></svg>
       Angle 1
     </button>
-    <button class="tabbtn" data-tab="angle4" data-title="Angle 2 · Retinal Duo" data-sub="Show the Retinal Duo, then reveal 3 extra products for the price of 2">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l7 3v5.2c0 4.4-3 8.2-7 9.3-4-1.1-7-4.9-7-9.3V6z"/><path d="M9.2 12l1.9 2 3.7-4"/></svg>
+    <button class="tabbtn" data-tab="angle9" data-title="Angle 2 &middot; Guess My Nighttime Duo &#127769;" data-sub="Open with a guessing game, then show the nighttime and morning routines">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
       Angle 2
     </button>
     <button class="tabbtn" data-tab="angle5" data-title="Angle 3 · Price stack" data-sub="Add up each product's price, then reveal the holiday special deal">
@@ -792,10 +769,6 @@
     <button class="tabbtn" data-tab="angle6" data-title="Angle 6 · Pore &amp; wrinkle care" data-sub="Relate to pore and fine-line worries, then show celeb and review proof">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20.5s-7-4.4-7-10a4 4 0 0 1 7-2.6 4 4 0 0 1 7 2.6c0 5.6-7 10-7 10z"/></svg>
       Angle 6
-    </button>
-    <button class="tabbtn" data-tab="angle9" data-title="Angle 7 &middot; Guess My Nighttime Duo &#127769;" data-sub="Open with a guessing game, then show the nighttime and morning routines">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
-      Angle 7
     </button>
   </nav>
   </div>
@@ -906,22 +879,51 @@
 
 
     <!-- ============ ANGLE 2 ============ -->
-    <section class="screen" id="tab-angle4">
-      <span class="eyebrow"><span class="chip night">Angle 2 &middot; Retinal Duo</span></span>
-      <h2 class="h">Show the Retinal Duo, then reveal <mark>3 extra products</mark> for the price of 2</h2>
+    <section class="screen" id="tab-angle9">
+      <span class="eyebrow"><span class="chip night">Angle 2 &middot; Guess My Nighttime Duo</span></span>
+      <h2 class="h">Guess My <mark>Nighttime Duo</mark>&nbsp;&#127769;</h2>
 
-      <nav class="step-jump" aria-label="Jump to a step"><span class="step-jump-label">Go to</span><a href="#a2-step-1" data-jump="a2-step-1" aria-label="Go to step 1">1</a><a href="#a2-step-2" data-jump="a2-step-2" aria-label="Go to step 2">2</a><a href="#a2-step-3" data-jump="a2-step-3" aria-label="Go to step 3">3</a><a href="#a2-step-4" data-jump="a2-step-4" aria-label="Go to step 4">4</a><a href="#a2-step-5" data-jump="a2-step-5" aria-label="Go to step 5">5</a><a href="#a2-step-6" data-jump="a2-step-6" aria-label="Go to step 6">6</a><a href="#a2-step-7" data-jump="a2-step-7" aria-label="Go to step 7">7</a></nav>
-      <div class="card hook-card">
-        <h3 class="h-sm">Scenes &amp; scripts &middot; 7 steps</h3>
-        <ul class="hooklist">
-          <li id="a2-step-1"><span class="idx">01</span><span><span class="scene-title">Hook &middot; the Duo for wrinkle and firmness care</span><span class="flow-row"><button type="button" class="ref-thumb flow-photo" data-photo="images/angle2-flow1.jpg" data-caption="01 &middot; Hook" aria-label="View photo: 01 Hook"><img src="images/angle2-flow1.jpg" alt="Woman with dots of blue and yellow cream across her face, dotting the Retinal Shot Booster near her eye" loading="lazy"></button><span class="flow-scene"><b>Scene</b>Close-up of your face with Dual Cream squeezed over the whole face, plus three small dots each on the eye wrinkles and smile lines.</span></span><span class="flow-lines"><span class="flow-line">&ldquo;This Duo is all you need for wrinkle and firmness care. It doesn't get better than this.&rdquo;</span><span class="flow-line">&ldquo;These two creams are <b>retinal</b>, a more evolved version of retinol.&rdquo;</span></span></span></li>
-          <li id="a2-step-2"><span class="idx">02</span><span><span class="scene-title">Retinal Shot Booster &middot; dot it on deep wrinkles</span><span class="flow-row"><button type="button" class="ref-thumb flow-photo" data-photo="images/angle2-flow3.jpg" data-caption="02 &middot; Retinal Shot Booster" aria-label="View photo: 02 &middot; Retinal Shot Booster"><img src="images/angle2-flow3.jpg" alt="Close-up of small dots of the Retinal Shot Booster beside the eye, with the Retinal Shot Booster tube" loading="lazy"></button><span class="flow-scene"><b>Scene</b>Dot small spots of the Booster on the forehead, eye wrinkles, and smile lines, then pat them in.</span></span><span class="flow-lines"><span class="flow-line">&ldquo;One of them is the <b>Retinal Shot Booster</b>. You probably know it already. It&rsquo;s really powerful, so you only need a little, dotted right on your deepest wrinkles.&rdquo;</span></span></span></li>
-          <li id="a2-step-3"><span class="idx">03</span><span><span class="scene-title">Retinal Dual Cream &middot; gentler care for a wider area</span><span class="flow-row"><button type="button" class="ref-thumb flow-photo" data-photo="images/angle2-flow4.jpg" data-caption="03 &middot; Retinal Dual Cream" aria-label="View photo: 03 &middot; Retinal Dual Cream"><img src="images/angle2-flow4.jpg" alt="Close-up of dots beside the eye and two swirls of the Retinal Dual Cream on the cheek, with the Retinal Dual Cream tube" loading="lazy"></button><span class="flow-scene"><b>Scene</b>Squeeze a generous amount of Dual Cream onto wide areas like the forehead and cheeks.</span></span><span class="flow-lines"><span class="flow-line">&ldquo;This one is the <b>Dual Cream</b>. The blue part is <b>panthenol</b>, so you get a gentler retinal care.&rdquo;</span><span class="flow-line">&ldquo;Use it on your whole face wherever you want firmness and wrinkle care, and even on your body.&rdquo;</span></span></span></li>
-          <li id="a2-step-4"><span class="idx">04</span><span><span class="scene-title">Special Deal &middot; three more products on top</span><span class="flow-row"><button type="button" class="ref-thumb flow-photo" data-photo="images/angle2-flow-deal.jpg" data-caption="04 &middot; Special Deal" aria-label="View photo: 04 Special Deal"><img src="images/angle2-flow-deal.jpg" alt="Woman pointing down at the five celimax products lined up on a counter" loading="lazy"></button><span class="flow-scene"><b>Scene</b>Start with only the Retinal Shot Booster and Dual Cream, then bring in the three Day Care products one by one.</span></span><span class="flow-lines"><span class="flow-line">&ldquo;These two were celimax&rsquo;s best wrinkle and firmness care Duo set. And right now, they&rsquo;re adding <b>these three</b> on top. Does that even make sense?&rdquo;</span></span></span></li>
-          <li id="a2-step-5"><span class="idx">05</span><span><span class="scene-title">Why the extra three &middot; retinal needs daytime care</span><span class="flow-row"><span class="flow-scene"><b>Scene</b>Free choice. Use any scene that fits.</span></span><span class="flow-lines"><span class="flow-line">&ldquo;There&rsquo;s a reason they&rsquo;re adding them. Retinal is sensitive to sunlight, so you can only use it <b>at night</b>.&rdquo;</span><span class="flow-line">&ldquo;But to get the most out of retinal, you need the right care during the day too. That&rsquo;s why you need these three.&rdquo;</span></span></span></li>
-          <li id="a2-step-6"><span class="idx">06</span><span><span class="scene-title">Day Care 3 products &middot; explain one by one</span><span class="flow-row"><button type="button" class="ref-thumb flow-photo" data-photo="images/angle2-flow6.jpg" data-caption="06 &middot; Day Care 3 products" aria-label="View photo: 06 Day Care 3 products"><img src="images/angle2-flow6.jpg" alt="Woman applying sunscreen to her cheek, holding the sunscreen with the toner and brightening cream in front" loading="lazy"></button><span class="flow-scene"><b>Scene</b>Squeeze out the Toner, TXA Cream, and TXA Sunscreen one at a time onto your face and the back of your hand while you explain each.</span></span><span class="flow-lines"><span class="flow-line">&ldquo;<b>Toner:</b> Apply it before any base skincare and it builds your skin barrier. So whatever you put on after, your skin stays calm and protected.&rdquo;</span><span class="flow-line">&ldquo;<b>TXA Cream:</b> It has niacinamide and TXA, so it hydrates while really helping with dull, darkened skin and dark spots.&rdquo;</span><span class="flow-line">&ldquo;<b>TXA Sunscreen:</b> This one is a game changer. It goes on with no white cast, feels like a moisturizer, like you&rsquo;re not even wearing it. And it&rsquo;s great under makeup.&rdquo;</span></span></span></li>
-          <li id="a2-step-7"><span class="idx">07</span><span><span class="scene-title">Wrap-up &middot; the Day &amp; Night routine and the deal</span><span class="flow-row"><button type="button" class="ref-thumb flow-photo" data-photo="images/angle2-flow7.jpg" data-caption="07 &middot; Wrap-up" aria-label="View photo: 07 Wrap-up"><img src="images/angle2-flow7.jpg" alt="Woman holding the Retinal Dual Cream and Retinal Shot Booster with the three day care products in front and a Save Day and Night Retinal Set banner" loading="lazy"></button><span class="flow-scene"><b>Scene</b>Show off the whole Day &amp; Night set.</span></span><span class="flow-lines"><span class="flow-line">&ldquo;And that&rsquo;s how this Day &amp; Night routine comes together. You get all <b>5 for the price of 2</b>.&rdquo;</span><span class="flow-line">&ldquo;It&rsquo;s a holiday special discount, so grab it before the price goes back up. When you see the <b>Orange Cart</b>, tap it. This is your best chance to get it for the price of 2.&rdquo;</span></span></span></li>
-        </ul>
+      <div class="hook-wrap duo-hook">
+        <p class="duo-label">Hook example &middot; 5.5 sec</p>
+        <video class="duo-player" autoplay muted loop controls playsinline preload="auto" poster="images/duo-reveal-poster.jpg" src="videos/celimax-retinal-duo-reveal.mp4"></video>
+      </div>
+
+      <div class="card duo-howto">
+        <h3 class="h-sm">Film the hook</h3>
+        <ol class="duo-steps">
+          <li><span class="duo-n">1</span><p><b>Set up the shot.</b> Film straight down with all five labels facing the camera. From left to right: toner, retinal booster, brightening cream, retinal dual cream, sunscreen.</p></li>
+          <li><span class="duo-n">2</span><p><b>Give viewers a moment to guess.</b> Show the question from the first frame. Bring both hands in from the bottom, hover over the products, and pause for a beat.</p></li>
+          <li><span class="duo-n">3</span><p><b>Reveal both at once.</b> Pick up the booster with your left hand and the dual cream with your right. Keep both labels visible and switch to the answer text as you lift them.</p></li>
+        </ol>
+        <p class="tip-line"><b>Filming tip</b>After you lift the duo out of frame, keep recording the three products left on the counter for two seconds. You'll use that shot later.</p>
+      </div>
+
+      <h3 class="duo-section"><span>After the hook</span></h3>
+      <div class="duo-scenes">
+        <article class="duo-scene">
+          <div class="duo-head"><span class="duo-sn">Scene 1</span><span class="duo-time">5.5&ndash;15 sec</span></div>
+          <h4>Show how you use the nighttime duo</h4>
+          <div class="duo-row"><span class="duo-k">What to film</span><p>Cut from the overhead reveal to a close-up of you holding the same two products. Tap a small amount of the booster onto a specific area, such as your forehead. Then show the two textures from one pump of the dual cream and smooth it over your face.</p></div>
+          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;I tap the booster right here on my forehead. Then I use the dual cream all over.&rdquo;</p></div>
+        </article>
+        <article class="duo-scene">
+          <div class="duo-head"><span class="duo-sn">Scene 2</span><span class="duo-time">15&ndash;18 sec</span></div>
+          <h4>What about the other three?</h4>
+          <div class="duo-row"><span class="duo-k">What to film</span><p>Use the overhead shot you saved earlier. Let viewers see the three products left on the counter. Cut to morning light as your hand reaches for the toner.</p></div>
+          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;And the other three? I'll show you in the morning.&rdquo;</p></div>
+        </article>
+        <article class="duo-scene">
+          <div class="duo-head"><span class="duo-sn">Scene 3</span><span class="duo-time">18&ndash;25 sec</span></div>
+          <h4>Show the morning routine</h4>
+          <div class="duo-row"><span class="duo-k">What to film</span><p>Film three quick clips: pat in the creamy toner, apply the brightening cream, then finish with sunscreen. Show each product going onto your skin.</p></div>
+          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;In the morning, I start with the creamy toner, follow with the brightening cream, and finish with SPF.&rdquo;</p></div>
+        </article>
+        <article class="duo-scene">
+          <div class="duo-head"><span class="duo-sn">Scene 4</span><span class="duo-time">25&ndash;30 sec</span></div>
+          <h4>Bring it back to the set</h4>
+          <div class="duo-row"><span class="duo-k">What to film</span><p>Return to the opening overhead shot. This time, group the three morning products together and the two nighttime products together, with the open Day &amp; Night Set box beside them.</p></div>
+          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;My morning routine and my nighttime retinal duo all come in this one box.&rdquo;</p></div>
+        </article>
       </div>
     </section>
 
@@ -1093,54 +1095,7 @@
       </div>
       <p class="ai-note">Contains AI-generated imagery</p>
     </section>
-    <!-- ============ ANGLE 7 ============ -->
-    <section class="screen" id="tab-angle9">
-      <span class="eyebrow"><span class="chip night">Angle 7 &middot; Guess My Nighttime Duo</span></span>
-      <h2 class="h">Guess My <mark>Nighttime Duo</mark>&nbsp;&#127769;</h2>
-
-      <div class="hook-wrap duo-hook">
-        <p class="duo-label">Hook example &middot; 5.5 sec</p>
-        <video class="duo-player" autoplay muted loop controls playsinline preload="auto" poster="images/duo-reveal-poster.jpg" src="videos/celimax-retinal-duo-reveal.mp4"></video>
-      </div>
-
-      <div class="card duo-howto">
-        <h3 class="h-sm">Film the hook</h3>
-        <ol class="duo-steps">
-          <li><span class="duo-n">1</span><p><b>Set up the shot.</b> Film straight down with all five labels facing the camera. From left to right: toner, retinal booster, brightening cream, retinal dual cream, sunscreen.</p></li>
-          <li><span class="duo-n">2</span><p><b>Give viewers a moment to guess.</b> Show the question from the first frame. Bring both hands in from the bottom, hover over the products, and pause for a beat.</p></li>
-          <li><span class="duo-n">3</span><p><b>Reveal both at once.</b> Pick up the booster with your left hand and the dual cream with your right. Keep both labels visible and switch to the answer text as you lift them.</p></li>
-        </ol>
-        <p class="tip-line"><b>Filming tip</b>After you lift the duo out of frame, keep recording the three products left on the counter for two seconds. You'll use that shot later.</p>
-      </div>
-
-      <h3 class="duo-section"><span>After the hook</span></h3>
-      <div class="duo-scenes">
-        <article class="duo-scene">
-          <div class="duo-head"><span class="duo-sn">Scene 1</span><span class="duo-time">5.5&ndash;15 sec</span></div>
-          <h4>Show how you use the nighttime duo</h4>
-          <div class="duo-row"><span class="duo-k">What to film</span><p>Cut from the overhead reveal to a close-up of you holding the same two products. Tap a small amount of the booster onto a specific area, such as your forehead. Then show the two textures from one pump of the dual cream and smooth it over your face.</p></div>
-          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;I tap the booster right here on my forehead. Then I use the dual cream all over.&rdquo;</p></div>
-        </article>
-        <article class="duo-scene">
-          <div class="duo-head"><span class="duo-sn">Scene 2</span><span class="duo-time">15&ndash;18 sec</span></div>
-          <h4>What about the other three?</h4>
-          <div class="duo-row"><span class="duo-k">What to film</span><p>Use the overhead shot you saved earlier. Let viewers see the three products left on the counter. Cut to morning light as your hand reaches for the toner.</p></div>
-          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;And the other three? I'll show you in the morning.&rdquo;</p></div>
-        </article>
-        <article class="duo-scene">
-          <div class="duo-head"><span class="duo-sn">Scene 3</span><span class="duo-time">18&ndash;25 sec</span></div>
-          <h4>Show the morning routine</h4>
-          <div class="duo-row"><span class="duo-k">What to film</span><p>Film three quick clips: pat in the creamy toner, apply the brightening cream, then finish with sunscreen. Show each product going onto your skin.</p></div>
-          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;In the morning, I start with the creamy toner, follow with the brightening cream, and finish with SPF.&rdquo;</p></div>
-        </article>
-        <article class="duo-scene">
-          <div class="duo-head"><span class="duo-sn">Scene 4</span><span class="duo-time">25&ndash;30 sec</span></div>
-          <h4>Bring it back to the set</h4>
-          <div class="duo-row"><span class="duo-k">What to film</span><p>Return to the opening overhead shot. This time, group the three morning products together and the two nighttime products together, with the open Day &amp; Night Set box beside them.</p></div>
-          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;My morning routine and my nighttime retinal duo all come in this one box.&rdquo;</p></div>
-        </article>
-      </div>
-    </section>    <!-- ============ HERO CONTENT ============ -->
+    <!-- ============ HERO CONTENT ============ -->
     <section class="screen" id="tab-hero">
       <span class="eyebrow"><span class="chip day">Hero content</span></span>
       <h2 class="h">Hero content for the <mark>Retinal Shot Booster</mark></h2>
@@ -1331,27 +1286,6 @@
     m.querySelector('.refmodal-close').addEventListener('click', () => closeModal(m));
     m.addEventListener('click', e => { if (e.target === m) closeModal(m); });
   });
-  // Angle 2: jump to a step, highlight the step in view
-  const topbar = document.querySelector('.topbar');
-  function setTopbarH(){ document.documentElement.style.setProperty('--topbar-h', topbar.offsetHeight + 'px'); }
-  setTopbarH(); window.addEventListener('resize', setTopbarH);
-  buttons.forEach(b => b.addEventListener('click', () => setTimeout(setTopbarH, 0)));
-  const jumpLinks = document.querySelectorAll('.step-jump a');
-  jumpLinks.forEach(a => {
-    a.addEventListener('click', e => {
-      e.preventDefault();
-      document.getElementById(a.dataset.jump).scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
-  });
-  function updateJump(){
-    if (!jumpLinks.length) return;
-    const line = topbar.offsetHeight + 90;
-    let current = null;
-    document.querySelectorAll('#tab-angle4 .hooklist li').forEach(li => { if (li.getBoundingClientRect().top <= line) current = li.id; });
-    jumpLinks.forEach(a => a.classList.toggle('on', a.dataset.jump === current));
-  }
-  window.addEventListener('scroll', updateJump, { passive: true });
-  updateJump();
   // Autoplay videos: play while visible, pause when scrolled away or the tab is hidden
   const autoVideos = document.querySelectorAll('video[autoplay]');
   if ('IntersectionObserver' in window) {
