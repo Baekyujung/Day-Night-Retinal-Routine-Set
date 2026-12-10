@@ -717,7 +717,10 @@
   #tab-angle9 .duo-row{margin-top:10px;}
   #tab-angle9 .duo-k{display:block;margin-bottom:4px;font-family:var(--display);font-size:10.5px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;color:var(--night);}
   #tab-angle9 .duo-row > p{margin:0;font-size:13.5px;line-height:1.55;color:var(--ink);}
-  #tab-angle9 .duo-row > p.scene-line{font-size:13.5px;line-height:1.5;padding:10px 12px;}
+  #tab-angle9 .duo-points{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;}
+  #tab-angle9 .duo-points li{position:relative;padding-left:16px;font-size:13.5px;line-height:1.55;color:var(--ink);}
+  #tab-angle9 .duo-points li::before{content:"";position:absolute;left:2px;top:0.62em;width:6px;height:6px;border-radius:50%;background:var(--night);}
+  #tab-angle9 .duo-points b{color:var(--day);font-weight:800;}  #tab-angle9 .duo-row > p.scene-line{font-size:13.5px;line-height:1.5;padding:10px 12px;}
   /* Tab bar: with 8 tabs, scroll sideways instead of squeezing the labels */
   nav.tabbar{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;}
   nav.tabbar::-webkit-scrollbar{display:none;}
@@ -902,29 +905,41 @@
         <article class="duo-scene">
           <div class="duo-head"><span class="duo-sn">Scene 1</span></div>
           <h4>Show how you use the nighttime duo</h4>
-          <div class="duo-row"><span class="duo-k">What to film</span><p>Cut from the overhead reveal to a close-up of you holding the same two products. Tap a small amount of the booster onto a specific area, such as your forehead. Then show the two textures from one pump of the dual cream and smooth it over your face.</p></div>
-          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;I tap the booster right here on my forehead. Then I use the dual cream all over.&rdquo;</p></div>
+          <div class="duo-row"><span class="duo-k">What to talk about</span>
+            <ul class="duo-points">
+              <li><b>Retinal Shot Booster:</b> a small amount on targeted spots, like around the eyes, on the forehead, and along smile lines.</li>
+              <li><b>Retinal Dual Cream:</b> all over the face and on wider areas, like the neck.</li>
+            </ul>
+          </div>
+          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;I dab a little booster around my eyes, on my forehead, and on my smile lines. Then I use the dual cream all over my face and neck.&rdquo;</p></div>
         </article>
         <article class="duo-scene">
           <div class="duo-head"><span class="duo-sn">Scene 2</span></div>
           <h4>What about the other three?</h4>
-          <div class="duo-row"><span class="duo-k">What to film</span><p>Use the overhead shot you saved earlier. Let viewers see the three products left on the counter. Cut to morning light as your hand reaches for the toner.</p></div>
-          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;And the other three? I'll show you in the morning.&rdquo;</p></div>
+          <div class="duo-row"><span class="duo-k">What to talk about</span>
+            <ul class="duo-points">
+              <li><b>Walk through the morning routine:</b> creamy toner, brightening cream, then sunscreen.</li>
+              <li><b>Why you need it:</b> retinal works at night. In the daytime, your skin needs help with dark spots and protection from UV.</li>
+              <li><b>Creamy toner:</b> hydrates and supports the skin barrier.</li>
+              <li><b>Brightening cream:</b> targets dark spots and uneven tone.</li>
+              <li><b>Sunscreen:</b> blocks UV so your results aren't undone, which matters even more when you use retinal at night.</li>
+            </ul>
+          </div>
+          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;And the other three? That's my morning routine. Retinal works at night, so in the morning I focus on dark spots and UV protection. The creamy toner hydrates, the brightening cream targets dark spots, and the SPF protects my skin from the sun.&rdquo;</p></div>
         </article>
         <article class="duo-scene">
           <div class="duo-head"><span class="duo-sn">Scene 3</span></div>
-          <h4>Show the morning routine</h4>
-          <div class="duo-row"><span class="duo-k">What to film</span><p>Film three quick clips: pat in the creamy toner, apply the brightening cream, then finish with sunscreen. Show each product going onto your skin.</p></div>
-          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;In the morning, I start with the creamy toner, follow with the brightening cream, and finish with SPF.&rdquo;</p></div>
-        </article>
-        <article class="duo-scene">
-          <div class="duo-head"><span class="duo-sn">Scene 4</span></div>
           <h4>Bring it back to the set</h4>
-          <div class="duo-row"><span class="duo-k">What to film</span><p>Return to the opening overhead shot. This time, group the three morning products together and the two nighttime products together, with the open Day &amp; Night Set box beside them.</p></div>
-          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;My morning routine and my nighttime retinal duo all come in this one box.&rdquo;</p></div>
+          <div class="duo-row"><span class="duo-k">What to talk about</span>
+            <ul class="duo-points">
+              <li><b>Day and night work together:</b> the morning three brighten and protect, and the nighttime duo firms and renews.</li>
+              <li><b>The whole set makes the routine complete.</b> Skip one side and you only get half the care.</li>
+              <li><b>All five come in one box,</b> so it's easy to start the full routine today.</li>
+            </ul>
+          </div>
+          <div class="duo-row"><span class="duo-k">What to say</span><p class="scene-line">&ldquo;Morning brightens and protects, and night firms and renews. You need the whole set for a complete routine, and all five come in this one box.&rdquo;</p></div>
         </article>
-      </div>
-    </section>
+      </div>    </section>
 
     <!-- ============ ANGLE 3 ============ -->
     <section class="screen" id="tab-angle5">
